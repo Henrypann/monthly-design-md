@@ -1,0 +1,710 @@
+{
+  "scope": "Pure-color text contrast only; not full Harness, browser accessibility certification, or release approval.",
+  "source": "User-provided candidate-preview.html; current repository Core and previous Trend.",
+  "themes": [
+    {
+      "id": "dark",
+      "label": "Obsidian",
+      "edition": "2026-11",
+      "tokens": {
+        "background": "#191B20",
+        "surface": "#282C33",
+        "surfaceMuted": "#333943",
+        "text": "#F2F3F5",
+        "textMuted": "#BBC1CB",
+        "border": "#4A505B",
+        "accent": "#65C9AC",
+        "onAccent": "#10251D",
+        "accentSoft": "#203B36",
+        "secondary": "#A89DC7",
+        "decorative": "#B5C4B0",
+        "success": "#69D5A9",
+        "warning": "#F2BF66",
+        "danger": "#FF8F91"
+      },
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "background",
+          "foregroundHex": "#F2F3F5",
+          "backgroundHex": "#191B20",
+          "ratio": 15.516610294348109,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "foregroundHex": "#F2F3F5",
+          "backgroundHex": "#282C33",
+          "ratio": 12.623779297501317,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surfaceMuted",
+          "foregroundHex": "#F2F3F5",
+          "backgroundHex": "#333943",
+          "ratio": 10.466824354812909,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "background",
+          "foregroundHex": "#BBC1CB",
+          "backgroundHex": "#191B20",
+          "ratio": 9.518982835940623,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surface",
+          "foregroundHex": "#BBC1CB",
+          "backgroundHex": "#282C33",
+          "ratio": 7.744316327992568,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surfaceMuted",
+          "foregroundHex": "#BBC1CB",
+          "backgroundHex": "#333943",
+          "ratio": 6.421088078532246,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "background",
+          "foregroundHex": "#69D5A9",
+          "backgroundHex": "#191B20",
+          "ratio": 9.591143925248057,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "foregroundHex": "#69D5A9",
+          "backgroundHex": "#282C33",
+          "ratio": 7.8030241029513885,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surfaceMuted",
+          "foregroundHex": "#69D5A9",
+          "backgroundHex": "#333943",
+          "ratio": 6.469764782574235,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "background",
+          "foregroundHex": "#F2BF66",
+          "backgroundHex": "#191B20",
+          "ratio": 10.18867201154423,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "foregroundHex": "#F2BF66",
+          "backgroundHex": "#282C33",
+          "ratio": 8.289152357922694,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surfaceMuted",
+          "foregroundHex": "#F2BF66",
+          "backgroundHex": "#333943",
+          "ratio": 6.872831006942043,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "background",
+          "foregroundHex": "#FF8F91",
+          "backgroundHex": "#191B20",
+          "ratio": 7.867209745612794,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "foregroundHex": "#FF8F91",
+          "backgroundHex": "#282C33",
+          "ratio": 6.400490676236309,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surfaceMuted",
+          "foregroundHex": "#FF8F91",
+          "backgroundHex": "#333943",
+          "ratio": 5.306874440211684,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "onAccent",
+          "background": "accent",
+          "foregroundHex": "#10251D",
+          "backgroundHex": "#65C9AC",
+          "ratio": 8.052517872525181,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "accentSoft",
+          "foregroundHex": "#F2F3F5",
+          "backgroundHex": "#203B36",
+          "ratio": 10.868547054336233,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "label": "Porcelain",
+      "edition": "2026-11",
+      "tokens": {
+        "background": "#F6F7F8",
+        "surface": "#FFFFFF",
+        "surfaceMuted": "#ECEFF1",
+        "text": "#242C2B",
+        "textMuted": "#58615F",
+        "border": "#D5DCDB",
+        "accent": "#167D61",
+        "onAccent": "#FFFFFF",
+        "accentSoft": "#DDEFE7",
+        "secondary": "#6F638A",
+        "decorative": "#A8BFA6",
+        "success": "#167C58",
+        "warning": "#936300",
+        "danger": "#B62D36"
+      },
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "background",
+          "foregroundHex": "#242C2B",
+          "backgroundHex": "#F6F7F8",
+          "ratio": 13.31705399545403,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "foregroundHex": "#242C2B",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 14.284061883571935,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surfaceMuted",
+          "foregroundHex": "#242C2B",
+          "backgroundHex": "#ECEFF1",
+          "ratio": 12.368194344180521,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "background",
+          "foregroundHex": "#58615F",
+          "backgroundHex": "#F6F7F8",
+          "ratio": 5.950746073045404,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surface",
+          "foregroundHex": "#58615F",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 6.3828550360927805,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surfaceMuted",
+          "foregroundHex": "#58615F",
+          "backgroundHex": "#ECEFF1",
+          "ratio": 5.526746677562398,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "background",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#F6F7F8",
+          "ratio": 4.824517743094418,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 5.17484648063124,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surfaceMuted",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#ECEFF1",
+          "ratio": 4.480763769817888,
+          "threshold": 4.5,
+          "pass": false
+        },
+        {
+          "foreground": "warning",
+          "background": "background",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#F6F7F8",
+          "ratio": 4.863765600153799,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 5.21694429139518,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surfaceMuted",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#ECEFF1",
+          "ratio": 4.517215159432194,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "background",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#F6F7F8",
+          "ratio": 5.728612959871384,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 6.144591893504989,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surfaceMuted",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#ECEFF1",
+          "ratio": 5.3204408748712035,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "onAccent",
+          "background": "accent",
+          "foregroundHex": "#FFFFFF",
+          "backgroundHex": "#167D61",
+          "ratio": 5.072250155426656,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "accentSoft",
+          "foregroundHex": "#242C2B",
+          "backgroundHex": "#DDEFE7",
+          "ratio": 11.95435556655543,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "previous",
+      "label": "Velvet Herbarium",
+      "edition": "2026-11",
+      "tokens": {
+        "background": "#F6EDE4",
+        "surface": "#FFF9F2",
+        "surfaceMuted": "#EDE2D7",
+        "text": "#523A36",
+        "textMuted": "#785B54",
+        "border": "#D9C6BB",
+        "accent": "#9C4457",
+        "onAccent": "#FFFFFF",
+        "accentSoft": "#EBD4D9",
+        "secondary": "#5B6A45",
+        "decorative": "#9CAC8A",
+        "success": "#167C58",
+        "warning": "#936300",
+        "danger": "#B62D36"
+      },
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "background",
+          "foregroundHex": "#523A36",
+          "backgroundHex": "#F6EDE4",
+          "ratio": 8.998613029070922,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "foregroundHex": "#523A36",
+          "backgroundHex": "#FFF9F2",
+          "ratio": 9.956301746642769,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surfaceMuted",
+          "foregroundHex": "#523A36",
+          "backgroundHex": "#EDE2D7",
+          "ratio": 8.159939516259426,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "background",
+          "foregroundHex": "#785B54",
+          "backgroundHex": "#F6EDE4",
+          "ratio": 5.303001434787346,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surface",
+          "foregroundHex": "#785B54",
+          "backgroundHex": "#FFF9F2",
+          "ratio": 5.867380037018173,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surfaceMuted",
+          "foregroundHex": "#785B54",
+          "backgroundHex": "#EDE2D7",
+          "ratio": 4.8087600636572105,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "background",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#F6EDE4",
+          "ratio": 4.473168849551729,
+          "threshold": 4.5,
+          "pass": false
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#FFF9F2",
+          "ratio": 4.949231474444026,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surfaceMuted",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#EDE2D7",
+          "ratio": 4.056268131592992,
+          "threshold": 4.5,
+          "pass": false
+        },
+        {
+          "foreground": "warning",
+          "background": "background",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#F6EDE4",
+          "ratio": 4.509558453851759,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#FFF9F2",
+          "ratio": 4.98949388818285,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surfaceMuted",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#EDE2D7",
+          "ratio": 4.0892662135362405,
+          "threshold": 4.5,
+          "pass": false
+        },
+        {
+          "foreground": "danger",
+          "background": "background",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#F6EDE4",
+          "ratio": 5.31142269710034,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#FFF9F2",
+          "ratio": 5.876697542772108,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surfaceMuted",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#EDE2D7",
+          "ratio": 4.816396461722401,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "onAccent",
+          "background": "accent",
+          "foregroundHex": "#FFFFFF",
+          "backgroundHex": "#9C4457",
+          "ratio": 6.216591762390507,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "accentSoft",
+          "foregroundHex": "#523A36",
+          "backgroundHex": "#EBD4D9",
+          "ratio": 7.411929707887586,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": "candidate",
+      "label": "Glacial Tide",
+      "edition": "2027-01",
+      "tokens": {
+        "background": "#F5FAFA",
+        "surface": "#FFFFFF",
+        "surfaceMuted": "#EFF7F6",
+        "text": "#183B40",
+        "textMuted": "#476166",
+        "border": "#B6CECE",
+        "accent": "#12676D",
+        "onAccent": "#FFFFFF",
+        "accentSoft": "#D7EFED",
+        "secondary": "#475B83",
+        "decorative": "#77C8C6",
+        "success": "#167C58",
+        "warning": "#936300",
+        "danger": "#B62D36"
+      },
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "background",
+          "foregroundHex": "#183B40",
+          "backgroundHex": "#F5FAFA",
+          "ratio": 11.468310192737198,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "foregroundHex": "#183B40",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 12.07967773390095,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "surfaceMuted",
+          "foregroundHex": "#183B40",
+          "backgroundHex": "#EFF7F6",
+          "ratio": 11.1047984961128,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "background",
+          "foregroundHex": "#476166",
+          "backgroundHex": "#F5FAFA",
+          "ratio": 6.290004488202629,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surface",
+          "foregroundHex": "#476166",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 6.6253201984715,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "textMuted",
+          "background": "surfaceMuted",
+          "foregroundHex": "#476166",
+          "backgroundHex": "#EFF7F6",
+          "ratio": 6.09062984931907,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "background",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#F5FAFA",
+          "ratio": 4.912941052485208,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 5.17484648063124,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "success",
+          "background": "surfaceMuted",
+          "foregroundHex": "#167C58",
+          "backgroundHex": "#EFF7F6",
+          "ratio": 4.757215273587498,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "background",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#F5FAFA",
+          "ratio": 4.952908240593305,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 5.21694429139518,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surfaceMuted",
+          "foregroundHex": "#936300",
+          "backgroundHex": "#EFF7F6",
+          "ratio": 4.795915619404593,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "background",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#F5FAFA",
+          "ratio": 5.8336064417288895,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#FFFFFF",
+          "ratio": 6.144591893504989,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surfaceMuted",
+          "foregroundHex": "#B62D36",
+          "backgroundHex": "#EFF7F6",
+          "ratio": 5.648698278326156,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "onAccent",
+          "background": "accent",
+          "foregroundHex": "#FFFFFF",
+          "backgroundHex": "#12676D",
+          "ratio": 6.5900047256159695,
+          "threshold": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "text",
+          "background": "accentSoft",
+          "foregroundHex": "#183B40",
+          "backgroundHex": "#D7EFED",
+          "ratio": 10.042756634005222,
+          "threshold": 4.5,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "sourceSha256": "b88a5309db38319fb60a2cd34caecc7c6336d5fe4abdeb14b0ba092c99cbbd5c",
+  "browser": "158.0.8127.108",
+  "mode": "Offline file://, isolated headless Chromium",
+  "reusedEvidence": {
+    "sourceSha256": "641c09224d3416fceb37d7629dc05f670fe693ebc1ea9984ebece907bce9d9a9",
+    "mode": "Isolated offline headless Chromium",
+    "passedBeforeLastAssertion": [
+      "30 layout cases: all five modules at 1440,1024,900,768,390,320px; no overflow; sidebar240/200/mobile;topbar64",
+      "Single visible module, active link, deep link reload, browser back, input retention",
+      "Three shell themes preserve identical sidebar/main/column geometry",
+      "Focus view, disclosure, saved feedback and JSON download",
+      "Drawer Tab/ShiftTab wrapping, Escape+focus restoration, link selection close, close button, backdrop, resize close, body scroll unlock"
+    ],
+    "failure": "No-JavaScript menu toggle remained visible due to CSS specificity; final change only fixes that selector."
+  },
+  "finalChange": "Only selector specificity for hidden no-JS menu control. Direct fragment loads explicitly restore page top.",
+  "finalTargetedChecks": {
+    "noJavaScript": {
+      "modules": 5,
+      "menuVisible": false,
+      "controls": 0
+    },
+    "desktopMenuHidden": true,
+    "mobileMenuVisible": true,
+    "mobileOpenClose": true,
+    "desktopAndMobileScreenshots": true
+  },
+  "pageErrors": [],
+  "externalRequests": [],
+  "limitations": [
+    "Full WCAG audit and real browser 200% zoom not claimed.",
+    "Full Harness and trend provenance remain pending."
+  ],
+  "previousVerifiedSource": "2f85d059b3c8ec77d74d98e40bd83ca978c32b27333cda8059828fca0bcd6606",
+  "deepLinkViewportCheck": [
+    {
+      "route": "overview",
+      "width": 1440,
+      "scrollY": 0,
+      "topbarTop": 0,
+      "titleTop": 96,
+      "active": "BODY"
+    },
+    {
+      "route": "comparison",
+      "width": 1440,
+      "scrollY": 0,
+      "topbarTop": 0,
+      "titleTop": 96,
+      "active": "BODY"
+    },
+    {
+      "route": "overview",
+      "width": 390,
+      "scrollY": 0,
+      "topbarTop": 0,
+      "titleTop": 80,
+      "active": "BODY"
+    }
+  ]
+}

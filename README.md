@@ -7,6 +7,10 @@
 ## 从这里开始
 
 - [设计系统契约](DESIGN_SYSTEM.md)：不随月份改变的规范、主题边界和验收标准
+- [Web Design 规范](web-design.md)：固定左侧导航、右侧模块的应用架构与三轨 Token 契约
+- [离线 Web 工作台](previews/candidate-preview.html)：五个模块、三轨组件、主题切换和真实对比度结果
+- [预览构建与验证](previews/README.md)：源码入口、构建命令和浏览器检查报告
+- [Theme Acceptance Harness 任务](tasks/theme-acceptance-harness.md)：已交付范围、现有证据与待实施验收工具
 - [Core tokens](themes/core.json)：排版、布局、经典深浅色基础和语义状态
 - [Dark / Obsidian](themes/dark.json)：本月深色主题点缀
 - [Light / Porcelain](themes/light.json)：本月浅色主题点缀
@@ -29,6 +33,18 @@ python3 scripts/validate_themes.py
 ~~~
 
 当前 2026-11 配色仅是可工作的**原创起始示例**，不冒充 Pantone 官方趋势结论。每月正式策展必须提供可追溯的趋势来源、日期以及自行选择配色的说明。
+
+## Web 工作台预览
+
+下载仓库后，直接打开 `previews/candidate-preview.html`，无需服务器或联网。桌面采用固定左侧导航，手机使用导航抽屉；右侧显示总览、三轨组件、色彩 Token、验收结果或设计原则。
+
+修改模板、样式或脚本后，用 Node.js 18 或更高版本重新生成单文件 HTML 和纯色文字对比度报告：
+
+~~~bash
+node scripts/build_candidate_preview.cjs
+~~~
+
+预览中的 Glacial Tide 为独立的 2027-01 候选。三轨当前对照为 50/51 项文字检查通过，其中 Porcelain 有 1 项已知失败；历史 Velvet Herbarium 为 14/17。生成器保留失败证据，不承担发布阻断；完整 Harness 与 GitHub Actions 接入仍见任务清单。
 
 ## 适用边界
 
