@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# Local intake history and intermediate backups; not project deliverables.
+tasks/*.local-intake.md
+reports/*.private.json
+reports/candidate-preview-before-sidebar-checks.json
+reports/workspace-prior-test-evidence.json
+previews/source/candidate-preview.before-sidebar.html

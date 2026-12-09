@@ -1,0 +1,8 @@
+# Keep generated HTML/report hashes stable across Windows and Linux checkouts.
+previews/*.html text eol=lf
+previews/*.css text eol=lf
+previews/*.js text eol=lf
+previews/source/*.html text eol=lf
+scripts/*.cjs text eol=lf
+reports/*.json text eol=lf
+*.png binary

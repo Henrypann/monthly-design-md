@@ -1,0 +1,759 @@
+{
+  "reportType": "local-intake-checks",
+  "scope": "Read-only baseline audit of the cloned repository. This is not delivery or acceptance of the Theme Acceptance Harness, browser preview, or full WCAG compliance.",
+  "observedAt": "2026-12-09T10:20:16.847361+08:00",
+  "clientDate": "2026-12-09",
+  "clientTimezone": "Asia/Taipei",
+  "repository": "https://github.com/Henrypann/monthly-design-md",
+  "commit": "eddfd72c421ee39ae1714360ef72a096372f094f",
+  "sourceSha256": {
+    "scripts/validate_themes.py": "73b2dc0c916779cda292451a6d06d9094380a272a9dc6250c7a46f0912dda509",
+    "themes/core.json": "5ef5a3f1e2aabbce0b75d3d9c1881bc86d0929ddb95fec636899a9e2e6fe76b5",
+    "themes/dark.json": "d528ed22019d3c8012edf037c5c652ff23d455ec7759758e0638acc3b7875509",
+    "themes/light.json": "963350ee287f3138118a6c50c3c7f0839c39b3ba39080c3d14a9de90fffccb6f",
+    "themes/trend.json": "21709599296c6d0d4c3aac429a581082dedc9fc6e7dcb5494b42db131d9abef0",
+    "archives/2026-11.json": "bcb0131b9f2752a6e36c4bf86789e770a227b02b0711c308da818f784f508db5"
+  },
+  "environment": {
+    "pythonExecutable": "<Python 3.13.13 executable>",
+    "pythonVersion": "3.13.13 (main, Sep 28 2026, 06:58:05) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "existingValidator": {
+    "command": [
+      "<Python 3.13.13 executable>",
+      "scripts/validate_themes.py"
+    ],
+    "workingDirectory": "<repository root>",
+    "exitCode": 0,
+    "stdout": "PASS: three themes, monthly snapshot and WCAG text contrast checks (2026-11)\n",
+    "stderr": "",
+    "coverage": "6 contrast pairs per theme; color format, metadata, monthly edition and archive snapshot checks; no status color contrast or fixed immutable baseline."
+  },
+  "independentContrastAudit": {
+    "implementation": "Executed with Python standard library in this local session, independently from validate_themes.py (no imports from that module).",
+    "resolution": "Classic: core.foundations[mode] then theme.tokens then core.status[mode]. Trend: theme.tokens then core.status[mode].",
+    "pairsPerTheme": [
+      [
+        "text",
+        "background"
+      ],
+      [
+        "text",
+        "surface"
+      ],
+      [
+        "text",
+        "surfaceMuted"
+      ],
+      [
+        "textMuted",
+        "background"
+      ],
+      [
+        "textMuted",
+        "surface"
+      ],
+      [
+        "textMuted",
+        "surfaceMuted"
+      ],
+      [
+        "success",
+        "background"
+      ],
+      [
+        "success",
+        "surface"
+      ],
+      [
+        "success",
+        "surfaceMuted"
+      ],
+      [
+        "warning",
+        "background"
+      ],
+      [
+        "warning",
+        "surface"
+      ],
+      [
+        "warning",
+        "surfaceMuted"
+      ],
+      [
+        "danger",
+        "background"
+      ],
+      [
+        "danger",
+        "surface"
+      ],
+      [
+        "danger",
+        "surfaceMuted"
+      ],
+      [
+        "onAccent",
+        "accent"
+      ],
+      [
+        "text",
+        "accentSoft"
+      ]
+    ],
+    "algorithm": {
+      "colorSpace": "sRGB #RRGGBB",
+      "normalization": "channel / 255",
+      "linearization": "c / 12.92 if c <= 0.04045, else ((c + 0.055) / 1.055) ** 2.4",
+      "luminance": "0.2126 * r_linear + 0.7152 * g_linear + 0.0722 * b_linear",
+      "contrast": "(max(luminance_fg, luminance_bg) + 0.05) / (min(luminance_fg, luminance_bg) + 0.05)",
+      "passRule": "raw ratio >= 4.5, with no rounding before comparison"
+    },
+    "total": 51,
+    "passed": 47,
+    "failed": 4,
+    "checks": [
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "text",
+        "backgroundToken": "background",
+        "foregroundHex": "#F2F3F5",
+        "backgroundHex": "#191B20",
+        "ratio": 15.51661029434811,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "text",
+        "backgroundToken": "surface",
+        "foregroundHex": "#F2F3F5",
+        "backgroundHex": "#282C33",
+        "ratio": 12.623779297501319,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "text",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#F2F3F5",
+        "backgroundHex": "#333943",
+        "ratio": 10.46682435481291,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "background",
+        "foregroundHex": "#BBC1CB",
+        "backgroundHex": "#191B20",
+        "ratio": 9.518982835940623,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "surface",
+        "foregroundHex": "#BBC1CB",
+        "backgroundHex": "#282C33",
+        "ratio": 7.744316327992568,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#BBC1CB",
+        "backgroundHex": "#333943",
+        "ratio": 6.421088078532246,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "success",
+        "backgroundToken": "background",
+        "foregroundHex": "#69D5A9",
+        "backgroundHex": "#191B20",
+        "ratio": 9.591143925248057,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "success",
+        "backgroundToken": "surface",
+        "foregroundHex": "#69D5A9",
+        "backgroundHex": "#282C33",
+        "ratio": 7.8030241029513885,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "success",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#69D5A9",
+        "backgroundHex": "#333943",
+        "ratio": 6.469764782574235,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "warning",
+        "backgroundToken": "background",
+        "foregroundHex": "#F2BF66",
+        "backgroundHex": "#191B20",
+        "ratio": 10.18867201154423,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "warning",
+        "backgroundToken": "surface",
+        "foregroundHex": "#F2BF66",
+        "backgroundHex": "#282C33",
+        "ratio": 8.289152357922694,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "warning",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#F2BF66",
+        "backgroundHex": "#333943",
+        "ratio": 6.872831006942043,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "danger",
+        "backgroundToken": "background",
+        "foregroundHex": "#FF8F91",
+        "backgroundHex": "#191B20",
+        "ratio": 7.867209745612794,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "danger",
+        "backgroundToken": "surface",
+        "foregroundHex": "#FF8F91",
+        "backgroundHex": "#282C33",
+        "ratio": 6.400490676236309,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "danger",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#FF8F91",
+        "backgroundHex": "#333943",
+        "ratio": 5.306874440211684,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "onAccent",
+        "backgroundToken": "accent",
+        "foregroundHex": "#10251D",
+        "backgroundHex": "#65C9AC",
+        "ratio": 8.052517872525181,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "dark",
+        "themeLabel": "Obsidian",
+        "foregroundToken": "text",
+        "backgroundToken": "accentSoft",
+        "foregroundHex": "#F2F3F5",
+        "backgroundHex": "#203B36",
+        "ratio": 10.868547054336235,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "text",
+        "backgroundToken": "background",
+        "foregroundHex": "#242C2B",
+        "backgroundHex": "#F6F7F8",
+        "ratio": 13.31705399545403,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "text",
+        "backgroundToken": "surface",
+        "foregroundHex": "#242C2B",
+        "backgroundHex": "#FFFFFF",
+        "ratio": 14.284061883571935,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "text",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#242C2B",
+        "backgroundHex": "#ECEFF1",
+        "ratio": 12.368194344180521,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "background",
+        "foregroundHex": "#58615F",
+        "backgroundHex": "#F6F7F8",
+        "ratio": 5.950746073045405,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "surface",
+        "foregroundHex": "#58615F",
+        "backgroundHex": "#FFFFFF",
+        "ratio": 6.382855036092781,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#58615F",
+        "backgroundHex": "#ECEFF1",
+        "ratio": 5.526746677562399,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "success",
+        "backgroundToken": "background",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#F6F7F8",
+        "ratio": 4.824517743094418,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "success",
+        "backgroundToken": "surface",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#FFFFFF",
+        "ratio": 5.17484648063124,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "success",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#ECEFF1",
+        "ratio": 4.480763769817888,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "warning",
+        "backgroundToken": "background",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#F6F7F8",
+        "ratio": 4.863765600153799,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "warning",
+        "backgroundToken": "surface",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#FFFFFF",
+        "ratio": 5.21694429139518,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "warning",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#ECEFF1",
+        "ratio": 4.517215159432194,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "danger",
+        "backgroundToken": "background",
+        "foregroundHex": "#B62D36",
+        "backgroundHex": "#F6F7F8",
+        "ratio": 5.728612959871385,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "danger",
+        "backgroundToken": "surface",
+        "foregroundHex": "#B62D36",
+        "backgroundHex": "#FFFFFF",
+        "ratio": 6.14459189350499,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "danger",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#B62D36",
+        "backgroundHex": "#ECEFF1",
+        "ratio": 5.320440874871204,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "onAccent",
+        "backgroundToken": "accent",
+        "foregroundHex": "#FFFFFF",
+        "backgroundHex": "#167D61",
+        "ratio": 5.072250155426656,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "text",
+        "backgroundToken": "accentSoft",
+        "foregroundHex": "#242C2B",
+        "backgroundHex": "#DDEFE7",
+        "ratio": 11.95435556655543,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "text",
+        "backgroundToken": "background",
+        "foregroundHex": "#523A36",
+        "backgroundHex": "#F6EDE4",
+        "ratio": 8.998613029070922,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "text",
+        "backgroundToken": "surface",
+        "foregroundHex": "#523A36",
+        "backgroundHex": "#FFF9F2",
+        "ratio": 9.956301746642769,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "text",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#523A36",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 8.159939516259426,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "background",
+        "foregroundHex": "#785B54",
+        "backgroundHex": "#F6EDE4",
+        "ratio": 5.303001434787346,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "surface",
+        "foregroundHex": "#785B54",
+        "backgroundHex": "#FFF9F2",
+        "ratio": 5.867380037018173,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "textMuted",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#785B54",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 4.8087600636572105,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "success",
+        "backgroundToken": "background",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#F6EDE4",
+        "ratio": 4.473168849551729,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "success",
+        "backgroundToken": "surface",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#FFF9F2",
+        "ratio": 4.949231474444026,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "success",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 4.056268131592992,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "warning",
+        "backgroundToken": "background",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#F6EDE4",
+        "ratio": 4.509558453851759,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "warning",
+        "backgroundToken": "surface",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#FFF9F2",
+        "ratio": 4.98949388818285,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "warning",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 4.0892662135362405,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "danger",
+        "backgroundToken": "background",
+        "foregroundHex": "#B62D36",
+        "backgroundHex": "#F6EDE4",
+        "ratio": 5.311422697100341,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "danger",
+        "backgroundToken": "surface",
+        "foregroundHex": "#B62D36",
+        "backgroundHex": "#FFF9F2",
+        "ratio": 5.876697542772109,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "danger",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#B62D36",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 4.816396461722402,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "onAccent",
+        "backgroundToken": "accent",
+        "foregroundHex": "#FFFFFF",
+        "backgroundHex": "#9C4457",
+        "ratio": 6.216591762390507,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "text",
+        "backgroundToken": "accentSoft",
+        "foregroundHex": "#523A36",
+        "backgroundHex": "#EBD4D9",
+        "ratio": 7.4119297078875865,
+        "threshold": 4.5,
+        "pass": true
+      }
+    ],
+    "failures": [
+      {
+        "themeId": "light",
+        "themeLabel": "Porcelain",
+        "foregroundToken": "success",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#ECEFF1",
+        "ratio": 4.480763769817888,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "success",
+        "backgroundToken": "background",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#F6EDE4",
+        "ratio": 4.473168849551729,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "success",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#167C58",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 4.056268131592992,
+        "threshold": 4.5,
+        "pass": false
+      },
+      {
+        "themeId": "trend",
+        "themeLabel": "Velvet Herbarium",
+        "foregroundToken": "warning",
+        "backgroundToken": "surfaceMuted",
+        "foregroundHex": "#936300",
+        "backgroundHex": "#EDE2D7",
+        "ratio": 4.0892662135362405,
+        "threshold": 4.5,
+        "pass": false
+      }
+    ],
+    "inferredAcceptanceExitCode": 1,
+    "exitCodeNote": "Independent audit writes this report successfully. inferredAcceptanceExitCode is the expected gate result, not a claim that an implemented Harness CLI was run."
+  },
+  "contractAudit": {
+    "immutablePaths": [
+      "layout",
+      "typography",
+      "status",
+      "foundations.dark",
+      "foundations.light"
+    ],
+    "classicMonthlyMutable": [
+      "accent",
+      "onAccent",
+      "accentSoft",
+      "secondary",
+      "decorative"
+    ],
+    "statusFields": [
+      "success",
+      "warning",
+      "danger"
+    ],
+    "secondaryTextField": "textMuted",
+    "trendMaterialLocation": "top-level material, not tokens.material",
+    "coreChangesRequire": "Explicit design system version change, not routine monthly curation."
+  },
+  "notVerified": [
+    "No Theme Acceptance Harness implementation or unit tests were delivered in this intake audit.",
+    "No browser rendering, keyboard, focus, transparency/gradient, or non-text contrast checks were run.",
+    "No candidate theme JSON or historical conversation attachments were recovered or accepted.",
+    "No theme colors, core values, archives, Git commits or remote repository were modified."
+  ],
+  "pathNormalization": "Machine-specific paths removed from the published report; runtime version, source hashes, results, and calculations are unchanged."
+}
