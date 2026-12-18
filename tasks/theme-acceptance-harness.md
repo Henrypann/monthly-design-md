@@ -2,7 +2,7 @@
 
 ## 当前状态
 
-当前已交付固定 Web 架构规范和可离线打开的主题工作台，完整 Theme Acceptance Harness 仍待实现。设计系统 Core 保持 v1.1.0，现行主题 edition 保持 2026-11。
+当前已交付固定 Web 架构规范和可离线打开的主题工作台，完整 Theme Acceptance Harness 仍待实现。设计系统 Core 保持 v1.1.0，现行主题 edition 更新为 2027-01，默认 Glacial Tide；Core 与经典 Token 保持原样。
 
 - [固定 Web 设计原则](../web-design.md)：左侧导航、右侧模块及主题不改变结构的约定。
 - [候选预览与源码说明](../previews/README.md)：五模块工作台、三轨组件、浏览器检查和构建命令。
@@ -10,7 +10,7 @@
 - [候选预览对比度报告](../reports/candidate-preview-contrast.json)：Obsidian 17/17、Porcelain 16/17、Velvet Herbarium 14/17、Glacial Tide 17/17。
 - [浏览器检查](../reports/candidate-preview-browser-checks.json)：离线加载、模块路由、响应式布局、抽屉与交互。
 
-预览使用用户提供的原始 HTML 作为候选色值快照。历史实现的 Harness 源码、独立基线与单元测试附件未取得，不能将历史完成声明视为当前仓库证据。Glacial Tide 2027-01 仍是独立候选；没有替换现行主题或核实 Pantone 趋势来源。
+预览使用用户提供的原始 HTML 作为候选色值快照。历史实现的 Harness 源码、独立基线与单元测试附件未取得，不能将历史完成声明视为当前仓库证据。Glacial Tide 2027-01 已经用户确认并替换现行 Trend，默认轨道为 trend；尚未核实 Pantone 趋势来源。
 
 ## 已有能力
 
@@ -46,7 +46,7 @@ reports/theme-acceptance/preview.html       # 验收结果对应的离线预览
 
 ## 完成标准
 
-1. 当前 2026-11 快照真实检查 51 组，报告 4 处已知失败；若数据变化，以可追溯结果为准。
+1. 历史 2026-11 快照真实检查 51 组，报告 4 处已知失败；2027-01 三轨 50/51，通过结果与已知失败保留。
 2. 回归测试能拒绝非法变更，并允许合法月度变更；基线不能从待验文件自动刷新。
 3. 当前主题不合格时验收命令返回非零退出码，单元测试通过不被误报成主题通过。
 4. 离线预览和 JSON 报告一致；浏览器检查与纯计算检查分别报告。
