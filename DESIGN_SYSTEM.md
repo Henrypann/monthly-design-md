@@ -26,6 +26,8 @@ const resolved = theme.kind === "classic"
 
 颜色不直接写在业务组件里；组件只用 resolved.background / surface / text / accent 等语义字段。保留各平台原生可访问性、动态字号与减少动态效果设置。
 
+默认主题由 [themes/default.json](themes/default.json) 指定，当前为 trend / Glacial Tide；无显式用户选择时使用该轨道，已有用户选择优先。此配置不属于 Core，不改变三轨 Token 契约。
+
 ## 3. 视觉使用规则
 
 - 4pt 精度、8pt 优先节奏；卡片圆角默认 16px；层级靠留白、排版、适度边框，而不是大面积发光特效。
