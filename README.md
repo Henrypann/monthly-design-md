@@ -2,7 +2,7 @@
 
 **3-Theme Design System v1.1** — 一套面向 Vibe Coding / AI Agent 开发的、可按月策展的跨项目视觉规范。
 
-> **固定骨架，动态色彩。** Dark / Obsidian 和 Light / Porcelain 的底色、表面、文字、排版及组件长期稳定；两套经典主题的强调色、辅助色、装饰色每月更新；Trend / Atelier 每月推出全新的视觉主题。三套主题始终共享同一交互结构与状态语义。
+> **固定骨架，动态色彩。** Dark / Obsidian 和 Light / Porcelain 的底色、表面、文字、排版及组件长期稳定；两套经典主题的强调色、辅助色、装饰色每月更新；Trend / Atelier 每月推出全新的视觉主题。当前默认主题为 **Glacial Tide（2027-01）**。三套主题始终共享同一交互结构与状态语义。
 
 ## 从这里开始
 
@@ -14,14 +14,16 @@
 - [Core tokens](themes/core.json)：排版、布局、经典深浅色基础和语义状态
 - [Dark / Obsidian](themes/dark.json)：本月深色主题点缀
 - [Light / Porcelain](themes/light.json)：本月浅色主题点缀
-- [Trend / Atelier](themes/trend.json)：本月完整潮流主题
+- [Trend / Glacial Tide](themes/trend.json)：当前默认潮流主题
+- [默认主题配置](themes/default.json)：初次打开时使用 trend；用户显式选择优先
+- [2027-01 快照](archives/2027-01.json)：Glacial Tide 正式主题版本
 - [2026-11 快照](archives/2026-11.json)：初始化月度主题归档
 - [月度策展 Agent Prompt](prompts/monthly-curator.md)：可交给 Codex、Claude Code 或其他 Agent 执行
 - [月度报告模板](templates/monthly-report.md)：每月输出的标准格式
 
 ## 快速使用
 
-1. 读取 themes/core.json，并根据主题读取 themes/dark.json、themes/light.json 或 themes/trend.json。
+1. 读取 themes/default.json（默认轨道为 trend，用户显式选择时覆盖），再读取 themes/core.json，并根据主题读取 themes/dark.json、themes/light.json 或 themes/trend.json。
 2. 经典主题按「Core foundations[mode] + Core status[mode] + 当月 tokens」合并；Trend 按「Trend tokens + Core status[mode]」合并。
 3. 业务 UI 只能引用语义 Token，不能为单个组件随机发明色彩。
 4. 每月 1 日策展后先提 PR：仅修改经典主题的 monthly tokens、Trend 全量主题及新增归档，过验收后再合并。
@@ -32,7 +34,7 @@
 python3 scripts/validate_themes.py
 ~~~
 
-当前 2026-11 配色仅是可工作的**原创起始示例**，不冒充 Pantone 官方趋势结论。每月正式策展必须提供可追溯的趋势来源、日期以及自行选择配色的说明。
+Glacial Tide 是用户确认采用的原创配色，非 Pantone 官方色板；官方趋势来源尚未核实。2026-11 历史原始配色仍可回溯。
 
 ## Web 工作台预览
 
@@ -44,7 +46,7 @@ python3 scripts/validate_themes.py
 node scripts/build_candidate_preview.cjs
 ~~~
 
-预览中的 Glacial Tide 为独立的 2027-01 候选。三轨当前对照为 50/51 项文字检查通过，其中 Porcelain 有 1 项已知失败；历史 Velvet Herbarium 为 14/17。生成器保留失败证据，不承担发布阻断；完整 Harness 与 GitHub Actions 接入仍见任务清单。
+Glacial Tide 已作为 2027-01 主题并设为默认；经典颜色完全保留，仅同步 edition。预览和报告从正式主题 JSON 构建。三轨当前对照为 50/51 项文字检查通过，其中 Porcelain 有 1 项已知失败；历史 Velvet Herbarium 为 14/17。生成器保留失败证据，不承担发布阻断；完整 Harness 与 GitHub Actions 接入仍见任务清单。
 
 ## 适用边界
 
