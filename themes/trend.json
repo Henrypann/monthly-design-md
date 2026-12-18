@@ -1,29 +1,29 @@
 {
   "id": "trend",
-  "label": "Velvet Herbarium",
+  "label": "Glacial Tide",
   "kind": "editorial",
   "mode": "light",
-  "edition": "2026-11",
+  "edition": "2027-01",
   "provenance": {
     "type": "original-concept",
-    "note": "原创示范配色；非 Pantone 官方色板，也不代表已核实的 2026-11 潮流预测。",
+    "note": "用户于 2026-12-18 确认采用的原创数字配色；冰川、海玻璃、冷雾。色值来自 previews/source/candidate-preview.original.html 的 2027-01 候选。未核实 Pantone 官方趋势来源，不宣称官方色号或趋势预测。",
     "sources": []
   },
   "tokens": {
-    "background": "#F6EDE4",
-    "surface": "#FFF9F2",
-    "surfaceMuted": "#EDE2D7",
-    "text": "#523A36",
-    "textMuted": "#785B54",
-    "border": "#D9C6BB",
-    "accent": "#9C4457",
+    "background": "#F5FAFA",
+    "surface": "#FFFFFF",
+    "surfaceMuted": "#EFF7F6",
+    "text": "#183B40",
+    "textMuted": "#476166",
+    "border": "#B6CECE",
+    "accent": "#12676D",
     "onAccent": "#FFFFFF",
-    "accentSoft": "#EBD4D9",
-    "secondary": "#5B6A45",
-    "decorative": "#9CAC8A"
+    "accentSoft": "#D7EFED",
+    "secondary": "#475B83",
+    "decorative": "#77C8C6"
   },
   "material": {
-    "finish": "soft-matte",
+    "finish": "frosted-matte",
     "shadow": "subtle",
     "gradient": "optional-and-sparse"
   }
