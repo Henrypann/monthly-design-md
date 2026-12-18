@@ -1,0 +1,63 @@
+{
+  "edition": "2027-01",
+  "designSystemVersion": "1.1.0",
+  "note": "用户确认 Glacial Tide；提前采用 2027-01 策展版本，经典轨仅同步 edition，Core 与全部经典颜色保持不变。Porcelain 已知对比度缺陷待独立 Core 升级。",
+  "dark": {
+    "id": "dark",
+    "label": "Obsidian",
+    "kind": "classic",
+    "mode": "dark",
+    "edition": "2027-01",
+    "tokens": {
+      "accent": "#65C9AC",
+      "onAccent": "#10251D",
+      "accentSoft": "#203B36",
+      "secondary": "#A89DC7",
+      "decorative": "#B5C4B0"
+    }
+  },
+  "light": {
+    "id": "light",
+    "label": "Porcelain",
+    "kind": "classic",
+    "mode": "light",
+    "edition": "2027-01",
+    "tokens": {
+      "accent": "#167D61",
+      "onAccent": "#FFFFFF",
+      "accentSoft": "#DDEFE7",
+      "secondary": "#6F638A",
+      "decorative": "#A8BFA6"
+    }
+  },
+  "trend": {
+    "id": "trend",
+    "label": "Glacial Tide",
+    "kind": "editorial",
+    "mode": "light",
+    "edition": "2027-01",
+    "provenance": {
+      "type": "original-concept",
+      "note": "用户于 2026-12-18 确认采用的原创数字配色；冰川、海玻璃、冷雾。色值来自 previews/source/candidate-preview.original.html 的 2027-01 候选。未核实 Pantone 官方趋势来源，不宣称官方色号或趋势预测。",
+      "sources": []
+    },
+    "tokens": {
+      "background": "#F5FAFA",
+      "surface": "#FFFFFF",
+      "surfaceMuted": "#EFF7F6",
+      "text": "#183B40",
+      "textMuted": "#476166",
+      "border": "#B6CECE",
+      "accent": "#12676D",
+      "onAccent": "#FFFFFF",
+      "accentSoft": "#D7EFED",
+      "secondary": "#475B83",
+      "decorative": "#77C8C6"
+    },
+    "material": {
+      "finish": "frosted-matte",
+      "shadow": "subtle",
+      "gradient": "optional-and-sparse"
+    }
+  }
+}
