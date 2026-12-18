@@ -2,8 +2,8 @@
 // The application shell owns navigation; modules keep their own DOM and state.
 const routes={
  overview:{title:'工作台总览',description:'查看当前主题、验收进度与固定的页面结构。'},
- comparison:{title:'三轨组件',description:'同一套组件与信息结构，对照经典深色、经典浅色和月度候选。'},
- palette:{title:'色彩 Token',description:'Glacial Tide 原创候选色板。主题调整视觉表达，页面结构保持稳定。'},
+ comparison:{title:'三轨组件',description:'同一套组件与信息结构，对照经典深色、经典浅色和月度潮流。'},
+ palette:{title:'色彩 Token',description:'Glacial Tide 原创色板。主题调整视觉表达，页面结构保持稳定。'},
  acceptance:{title:'验收结果',description:'分开查看通过项、已知缺陷和发布前待验事项。'},
  principles:{title:'设计原则',description:'固定左侧导航，右侧承载模块与信息；布局作为长期契约维护。'}
 };
@@ -52,11 +52,11 @@ document.getElementById('shell-theme').addEventListener('change',event=>{
  const theme=report.themes.find(t=>t.id===event.target.value);
  const mapping={ink:'text',muted:'textMuted',paper:'background',surface:'surface',teal:'accent','on-accent':'onAccent',line:'border',soft:'accentSoft'};
  Object.entries(mapping).forEach(([css,token])=>document.documentElement.style.setProperty('--'+css,theme.tokens[token]));
- document.documentElement.style.colorScheme=theme.id==='dark'?'dark':'light';
+ document.documentElement.style.colorScheme=theme.mode;
  document.getElementById('theme-status').textContent='界面主题已切换为 '+theme.label+'，布局保持不变。';
 });
 const grid=document.getElementById('theme-grid');
-function setView(focus){grid.classList.toggle('focus-view',focus);grid.querySelectorAll('.theme-panel').forEach(panel=>panel.hidden=focus&&panel.id!=='theme-candidate');document.getElementById('view-all').setAttribute('aria-pressed',String(!focus));document.getElementById('view-candidate').setAttribute('aria-pressed',String(focus));}
+function setView(focus){grid.classList.toggle('focus-view',focus);grid.querySelectorAll('.theme-panel').forEach(panel=>panel.hidden=focus&&panel.id!=='theme-trend');document.getElementById('view-all').setAttribute('aria-pressed',String(!focus));document.getElementById('view-candidate').setAttribute('aria-pressed',String(focus));}
 document.getElementById('view-all').addEventListener('click',()=>setView(false));
 document.getElementById('view-candidate').addEventListener('click',()=>setView(true));
 document.querySelectorAll('.demo-save').forEach(button=>button.addEventListener('click',()=>{const input=document.getElementById('note-'+button.dataset.theme);const message=document.getElementById('message-'+button.dataset.theme);if(!input.value.trim()){message.textContent='请先写下一个目标。';input.focus();return;}message.textContent='已在本页保存：'+input.value.trim()+'（刷新后清除）';}));
