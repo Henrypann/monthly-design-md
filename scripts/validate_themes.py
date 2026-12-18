@@ -59,6 +59,9 @@ def check_pairs(name, tokens):
 def main():
     core = load("themes/core.json")
     themes = {name: load(f"themes/{name}.json") for name in ("dark", "light", "trend")}
+    default = load("themes/default.json")
+    if not isinstance(default, dict) or set(default) != {"defaultTheme"} or default.get("defaultTheme") not in ("dark", "light", "trend"):
+        fail("themes/default.json: defaultTheme must select dark, light or trend")
     if core.get("version") != "1.1.0":
         fail("core.version must be 1.1.0")
     for mode in ("dark", "light"):

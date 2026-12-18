@@ -1,11 +1,13 @@
 {
   "scope": "Pure-color text contrast only; not full Harness, browser accessibility certification, or release approval.",
-  "source": "User-provided candidate-preview.html; current repository Core and previous Trend.",
+  "source": "Active theme JSON, configured default, and archived November Trend.",
+  "defaultTheme": "trend",
   "themes": [
     {
       "id": "dark",
       "label": "Obsidian",
-      "edition": "2026-11",
+      "edition": "2027-01",
+      "mode": "dark",
       "tokens": {
         "background": "#191B20",
         "surface": "#282C33",
@@ -181,7 +183,8 @@
     {
       "id": "light",
       "label": "Porcelain",
-      "edition": "2026-11",
+      "edition": "2027-01",
+      "mode": "light",
       "tokens": {
         "background": "#F6F7F8",
         "surface": "#FFFFFF",
@@ -531,9 +534,10 @@
       ]
     },
     {
-      "id": "candidate",
+      "id": "trend",
       "label": "Glacial Tide",
       "edition": "2027-01",
+      "mode": "light",
       "tokens": {
         "background": "#F5FAFA",
         "surface": "#FFFFFF",

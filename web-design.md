@@ -7,10 +7,10 @@
 - 本地导入日期：2026-12-09（Asia/Taipei）。
 - 来源仓库：<https://github.com/Henrypann/monthly-design-md>。
 - 基准提交：`eddfd72c421ee39ae1714360ef72a096372f094f`。
-- 当前主题版本：`2026-11`；导入日期不改变主题 edition。
+- 当前主题版本：`2027-01`；默认 Glacial Tide（用户于 2026-12-18 确认提前采用）。
 - 关联任务：[Theme Acceptance Harness](tasks/theme-acceptance-harness.md)。
 - 本次实测：[本地导入检查报告](reports/local-intake-checks.json)。该报告不是完整 Harness 或浏览器验收结果。
-- 当前候选预览：[candidate-preview.html](previews/candidate-preview.html)；[候选文字对比度报告](reports/candidate-preview-contrast.json)。
+- 当前主题预览：[candidate-preview.html](previews/candidate-preview.html)；[候选文字对比度报告](reports/candidate-preview-contrast.json)。
 
 ## 1. 固定原则与视觉方向
 
@@ -25,7 +25,7 @@
 
 为同一套 Web 页面提供 Dark / Obsidian、Light / Porcelain、Trend / Atelier 三条视觉轨道。内容、信息架构、组件结构和交互行为完全一致；切换主题只改变允许变化的视觉属性。
 
-界面采用清晰的信息层级、稳定的系统字体、适量留白和细边框。经典深色强调精密与克制，经典浅色强调柔和与清晰，月度潮流在同一骨架上表达当月气氛。当前潮流主题是 **Velvet Herbarium**，它是原创演示配色，不代表已验证的官方趋势。
+界面采用清晰的信息层级、稳定的系统字体、适量留白和细边框。经典深色强调精密与克制，经典浅色强调柔和与清晰，月度潮流在同一骨架上表达当月气氛。当前潮流主题是 **Glacial Tide**，也是默认主题。原创配色，不代表已验证的官方趋势。
 
 规范也用于可离线打开的 **Theme Acceptance Preview**：在固定应用壳中切换工作台总览、三轨组件、色彩 Token、验收结果和设计原则五个模块。三轨并排只发生在“组件”模块内部，不改变整个应用的导航布局。预览是工程验收样本，不承担生产业务。
 
@@ -64,19 +64,19 @@ function resolveTheme(core, theme) {
 
 ### 当前解析色板
 
-| 语义 Token | Obsidian | Porcelain | Velvet Herbarium |
+| 语义 Token | Obsidian | Porcelain | Glacial Tide |
 | --- | --- | --- | --- |
-| `background` | `#191B20` | `#F6F7F8` | `#F6EDE4` |
-| `surface` | `#282C33` | `#FFFFFF` | `#FFF9F2` |
-| `surfaceMuted` | `#333943` | `#ECEFF1` | `#EDE2D7` |
-| `text` | `#F2F3F5` | `#242C2B` | `#523A36` |
-| `textMuted` | `#BBC1CB` | `#58615F` | `#785B54` |
-| `border` | `#4A505B` | `#D5DCDB` | `#D9C6BB` |
-| `accent` | `#65C9AC` | `#167D61` | `#9C4457` |
+| `background` | `#191B20` | `#F6F7F8` | `#F5FAFA` |
+| `surface` | `#282C33` | `#FFFFFF` | `#FFFFFF` |
+| `surfaceMuted` | `#333943` | `#ECEFF1` | `#EFF7F6` |
+| `text` | `#F2F3F5` | `#242C2B` | `#183B40` |
+| `textMuted` | `#BBC1CB` | `#58615F` | `#476166` |
+| `border` | `#4A505B` | `#D5DCDB` | `#B6CECE` |
+| `accent` | `#65C9AC` | `#167D61` | `#12676D` |
 | `onAccent` | `#10251D` | `#FFFFFF` | `#FFFFFF` |
-| `accentSoft` | `#203B36` | `#DDEFE7` | `#EBD4D9` |
-| `secondary` | `#A89DC7` | `#6F638A` | `#5B6A45` |
-| `decorative` | `#B5C4B0` | `#A8BFA6` | `#9CAC8A` |
+| `accentSoft` | `#203B36` | `#DDEFE7` | `#D7EFED` |
+| `secondary` | `#A89DC7` | `#6F638A` | `#475B83` |
+| `decorative` | `#B5C4B0` | `#A8BFA6` | `#77C8C6` |
 | `success` | `#69D5A9` | `#167C58` | `#167C58` |
 | `warning` | `#F2BF66` | `#936300` | `#936300` |
 | `danger` | `#FF8F91` | `#B62D36` | `#B62D36` |
@@ -103,7 +103,7 @@ function resolveTheme(core, theme) {
 }
 ```
 
-产品页面只设置一个活动主题根；验收页给三个面板分别设置相同属性集合，不能在 `:root` 来回覆盖而串色。原生控件的 `color-scheme` 同步到各面板。初始选择可采用操作系统深浅偏好，用户显式选择优先；存储不可用时仍应正常渲染。
+产品页面只设置一个活动主题根；验收页给三个面板分别设置相同属性集合，不能在 `:root` 来回覆盖而串色。原生控件的 `color-scheme` 同步到各面板。初次打开使用 themes/default.json 指定的 trend（当前 Glacial Tide）；用户显式选择优先；存储不可用时仍应正常渲染。
 
 ## 4. 固定 Web 应用壳与模块架构
 
@@ -293,7 +293,7 @@ src/
 
 原 `scripts/validate_themes.py` 每主题检查 6 组文字组合；它验证状态色格式，但没有将状态色合并进对比度检查，也没有独立不可变基线。
 
-当前快照的扩展矩阵预期应拦截以下组合，本次实测值与原始精度见 [检查报告](reports/local-intake-checks.json)：
+历史 2026-11 快照的扩展矩阵应拦截以下组合，本次实测值与原始精度见 [检查报告](reports/local-intake-checks.json)：
 
 | 主题 | 组合 | 比值（显示两位） | 结论 |
 | --- | --- | --- | --- |
@@ -304,8 +304,8 @@ src/
 
 Porcelain 的问题涉及 Core 固定状态色与固定背景，修复要经过显式设计系统版本变更。月度策展不能通过改 Core、放宽门槛或跳过检查解决。
 
-用户随后提供了 **Glacial Tide / 2027-01** 的原始 HTML，已保存在 [原版备份](previews/source/candidate-preview.original.html)。其候选 Token 已提取并重新计算：17/17 组纯色文字对比度通过；Obsidian 为 17/17、Porcelain 为 16/17、旧 Velvet Herbarium 为 14/17，详见 [候选对比度报告](reports/candidate-preview-contrast.json)。经典轨仍为 2026-11，候选仍为未发布的 2027-01，不能混称为同一期正式发布。
+用户随后提供了 **Glacial Tide / 2027-01** 的原始 HTML，已保存在 [原版备份](previews/source/candidate-preview.original.html)。其候选 Token 已提取并重新计算：17/17 组纯色文字对比度通过；Obsidian 为 17/17、Porcelain 为 16/17、旧 Velvet Herbarium 为 14/17，详见 [候选对比度报告](reports/candidate-preview-contrast.json)。现已将三轨 edition 同步至 2027-01，正式 Trend 使用同一组 Glacial Tide Token，默认轨道为 trend；经典颜色未变。
 
 月度研究与工程验收独立推进。Pantone 等趋势来源与发布日期仍需核验；候选通过指定文字检查不等于全面验收或发布批准。完整 Harness 的不可变 Token 回归、GitHub Actions 接入和完整无障碍验收仍为独立待办。
 
-“左侧导航、右侧模块信息”是本预览的固定 Web 架构。预览与文档更新不修改现有主题、Core、归档或生产应用；仓库提交和合并依任务授权执行，应用发布仍是独立操作。
+“左侧导航、右侧模块信息”是本预览的固定 Web 架构。此次主题更新新增 2027-01 归档而不覆盖历史；Core 和生产应用不变；仓库提交和合并依任务授权执行，应用发布仍是独立操作。
